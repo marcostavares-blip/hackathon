@@ -18,3 +18,4 @@ Welcome to the repo. Abandon all merge conflicts, ye who enter here.
 
 - Write meaningful commit messages. "fix stuff" is not meaningful.
 
+# hackathon
